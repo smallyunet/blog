@@ -172,56 +172,6 @@
   </entry>
   
   <entry>
-    <title>AI Agent 看板</title>
-    <link href="https://smallyu.net/2026/06/18/AI-Agent%E7%9C%8B%E6%9D%BF/"/>
-    <id>https://smallyu.net/2026/06/18/AI-Agent%E7%9C%8B%E6%9D%BF/</id>
-    <published>2026-06-18T13:56:27.000Z</published>
-    <updated>2026-06-18T14:21:51.804Z</updated>
-    
-    <content type="html"><![CDATA[<p>有一个给 AI Agent 设计的看板工具叫 Multica，理念是本地部署，本地运行的 AI 比如 Codex、Claude Code、Antigravity 等都以 Agent 形式接入看板，然后你就可以给 AI Agent 分配任务、管理项目进度等。</p><p>看到这个产品后有感而发。</p><p>对于这个产品本身，怎么理解这个事情呢，我觉得可以这样理解：</p><p>首先看板工具是指类似 Jira、Linear、GitHub Project、Notion 这些知名的项目管理工具。</p><p>然后先不说 AI，就说人，假如就是一些真实的人、真实的员工、真实的技术团队。有能力通过任务面板把技术团队管理明白的 leader，包括任务怎么分配、任务时长、任务难度的定义、结果怎么验收等等。对于能处理好任务、把项目进度安排的井井有条的 leader，这个 AI Agent 看板工具才有意义。</p><p>也就是说，对于已经具备能力管理好 “人” 的 leader 型人，他才需要把员工换成 AI，然后在看板工具上给 AI 分配任务这种产品。</p><p>AI 相对于人类，有优点也有弱点。优点就是效率高，你给它明确的任务，它能执行的很好。但是 AI 的弱点在于，不需要主动汇报工作、没有情绪，也不需要承担责任。如果 AI 把你的数据库删了，或者强硬汇报错误的内容、或者突然降智听不懂人话了，你能拿他怎么办呢？骂它？扣它工资？给它讲道理、画大饼让它内疚？</p><p>所以当你作为一个能管理好员工或者下属的 leader，试图通过 AI 降本增效的时候，这个 AI Agent 看板工具才能发挥作用。而与此同时，这个 leader 也得好好掂量一下能不能用好 AI。</p><p>下一个问题，AI 能提高效率是显而易见的，但是 AI 真的能降低成本吗？用 Codex 日常写代码一天三四个小时，需要开每个月 100 美元的套餐。如果更高强度使用，大概一天六七个小时运行时长的话，每个月 200 美元的套餐是必需的。</p><p>同时考虑到 Codex 有周限额和日限额，200 美元的套餐跑满肯定不够，算作一个 AI Agent 300 美元吧。然后看板工具的意义当然在于，多个 Agent 同时运行。如果只需要一个，在 Codex 里用就行，没有必要看板。</p><p>那么按照小型技术团队 3 个人的规模来算，AI Agent 的费用算作一个月 1000 美元吧。</p><p>也就是说，原本也许 1 leader + 2 senior + 1 junior 配置的技术团队，可以精简为 1 leader + 2 Codex + 1 Antigravity。要只算订阅费的话，是不是真的节省了不少成本？</p><p>不过还要考虑一个小问题，人类队伍中 leader 不需要独自承担责任，只需要验收就行。但是在 Agent 的配置形式下，leader 必然是更忙更累的，因为需要 review 所有 AI 的工作结果、手动打字（甚至不能语音和会议）来同步给 AI 工作任务、需要把任务边界和规则定义的非常清楚。相信做过技术的话就会理解，看似用 AI 代替了大量人力，但同时极大增加了 leader 的负荷。这种推演方式下 leader 一定是忙不过来的。</p><p>所以可以退一步，改为 2 leader + 2 Codex + 2 Antigravity 的模式，也就是 (1 leader + 1 Codex + 1 Antigravity)*2 的模式。这样的话 leader（或者工程师）的工作负荷勉强合理、工作任务能够合理完成。这种模式下，成本变成了多少呢？</p><p>继续下一个问题，刚才的讨论一直有一个前提，就是这个 leader 本身有能力管理好 “人”，在此基础上去使用 AI。那么如果本身这个 leader（工程师）不具备管理人类的能力呢？</p><p>结合之前提到的 AI 的弱点，那么工作一定是一团糟糕的，毫无疑问。难道我们或者你，在过往的工作经历中没有遇到过管理能力糟糕的 leader 吗？设想他们管理一堆不需要承担责任的 AI Agent，真的能让工作或者项目完成的更好吗？</p><p>总的来说，项目的任务看板工具实际上不是技术问题而是管理问题。有能力用好看板的人没那么需要 AI，没有能力用好看板的人也用不好 AI。</p><p><br><br></p><img src="summary.png" width="80%">]]></content>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;有一个给 AI Agent 设计的看板工具叫 Multica，理念是本地部署，本地运行的 AI 比如 Codex、Claude Code、Antigravity 等都以 Agent 形式接入看板，然后你就可以给 AI Agent</summary>
-        
-      
-    
-    
-    
-    
-    <category term="AI" scheme="https://smallyu.net/tags/AI/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>被 AI 工具裹挟的程序员</title>
-    <link href="https://smallyu.net/2026/06/04/%E8%A2%ABAI%E5%B7%A5%E5%85%B7%E8%A3%B9%E6%8C%9F%E7%9A%84%E7%A8%8B%E5%BA%8F%E5%91%98/"/>
-    <id>https://smallyu.net/2026/06/04/%E8%A2%ABAI%E5%B7%A5%E5%85%B7%E8%A3%B9%E6%8C%9F%E7%9A%84%E7%A8%8B%E5%BA%8F%E5%91%98/</id>
-    <published>2026-06-04T09:02:57.000Z</published>
-    <updated>2026-09-21T07:19:36.699Z</updated>
-    
-    <content type="html"><![CDATA[<p>6月1日，GitHub Copilot 换成了根据使用量计费的模式。按照我原本的使用习惯，新的计费模式下，一个月至少得花 800 美元才够用，所以不得不寻找更便宜的套餐。这也就导致最近两三天，除了关心工作内容本身，我还需要花费大量时间和精力去体验 Antigravity、CodexX 等工具和模型，以及解决不同工具之间切换带来的上下文摩擦。</p><p>当然我还是坚持一贯的偏见：不用 Claude Code 的工具和模型。因为 Claude Code 的模型太过听话，出现路灯效应的现象比较严重。</p><br><p>由此联想到的问题是，自从有了 AI，我们开始关心的话题变成了：</p><ol><li>哪个 AI 模型好用</li><li>哪个 AI 套餐便宜</li><li>哪个 AI 工具好用、prompt 工程做得好</li></ol><p>而 AI 出现以前，我们关心的问题是：</p><ol><li>哪种编程语言好用</li><li>哪种编程语言编译速度快、写起来简单、心智负担小、运行时错误可控</li><li>哪种 IDE 好用</li></ol><p>在 AI 出现以前，有个人站出来说：</p><ol><li>编程语言是不重要的，编程思想才重要</li><li>编程语言的语法是不重要的，从本质上理解语义才重要</li><li>我教给你们学会所有编程语言的方法</li><li>我的工作不是去评价现有的垃圾语言，而是去设计最先进、优雅的编程语言</li><li>……</li></ol><p>那么 AI 出现以后，会不会有个人站出来说：</p><ol><li>AI 模型是不重要的，重要的是使用 AI 的人</li><li>好的程序员应该懂得如何驾驭各种 AI 模型</li><li>理解 AI 模型的能力只是表面，要深刻理解 AI 模型的训练方法、“智力”的来源才重要</li><li>我教给你们理解所有 AI 模型的方法</li><li>我的工作不是评价现有的垃圾模型，而是设计最高效、最先进的 AI 模型</li><li>……</li></ol><p>会不会有这样的人出现呢？🐶</p><br><p>其实我有一个更深层次的焦虑：</p><p>AI 时代，我们曾经学的那些编程语言、原理，都是手工艺时代的知识和技能，是不是已经过期、过时、不重要了？你可以说它本质上重要，但是事实上确实 AI 抹平了大多数程序员的能力。</p><p>或者我换个问题，AI 时代，理解 Lambda 演算还重要吗？把图灵放到现代，他肯定不会写代码，调 API 的能力和普通程序员用 AI 写出来的差不了多少。你觉得这个观点能带来什么启发？</p><br><h3 id="更新（2026年9月21日）"><a href="#更新（2026年9月21日）" class="headerlink" title="更新（2026年9月21日）"></a>更新（2026年9月21日）</h3><p>2026年6月1日，因为 GitHub Copilot 的计费政策变动，原本每月 $100 就够用，后来预计需要 $800 每月，所以离开了 GitHub Copilot，开始使用 CodeX的 ChatGPT Pro 20x 套餐，每月花费 $200。</p><p>2026年9月10日，CodeX 修改了套餐政策，不再允许新订阅每月 $200 的 Pro 20x 套餐，我手上只有每月 $100 的 Pro 5x 套餐。于是因为额度不够用，找到了 Cursor+Grok 4.6 的方案，开了每月 $20 的套餐，还在试用。</p><p>时间过的如此之快，世界变得如此之快，是超出预期的。6月份之前，CodeX 还不成熟，只是一个很肋助的 Cloud Agent 工具。那个时候 GPT 5.5 才刚发布。6月份之后，CodeX 突然非常好用，GPT5.6 也逐渐发布，CodeX 上的周额度被 Tibo 玩成了一场巨大的传播力极广的营销手段。</p><p>于此同时，6月份，似乎一夜之间，所有的AI模型厂商都在做 Agent 工具，CodeX，Antigravity、Claude Code、Cursor，都做成了不依赖于 IDE 的独立 Agent 工具，各用各的模型。工具的选择，背后是模型的选择。</p><p>与此同时，我的工作内容，一开始叫 PredictDog，5月份初次上线，运营到 6月份时继续迭代更新（此时我用上了 CodeX），接着7月份世界杯结束，PredictDog 在世界杯期间的表现非常失败，PredictDog 改名为 Virae.ai，转向 Agentic Trading 的方向，重点做 Polymarket BTC5m 的自动交易策略。经过 2 个月的迭代和尝试，直到 9月，运营数据没有起色。我以为自己使用 CodeX 已经很久，没想到回头来看其实只用了 3 个月。</p>]]></content>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;6月1日，GitHub Copilot 换成了根据使用量计费的模式。按照我原本的使用习惯，新的计费模式下，一个月至少得花 800 美元才够用，所以不得不寻找更便宜的套餐。这也就导致最近两三天，除了关心工作内容本身，我还需要花费大量时间和精力去体验</summary>
-        
-      
-    
-    
-    
-    
-    <category term="AI" scheme="https://smallyu.net/tags/AI/"/>
-    
-  </entry>
-  
-  <entry>
     <title>为什么买的加密货币一定要去中心化</title>
     <link href="https://smallyu.net/2026/05/16/%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B9%B0%E7%9A%84%E5%8A%A0%E5%AF%86%E8%B4%A7%E5%B8%81%E4%B8%80%E5%AE%9A%E8%A6%81%E5%8E%BB%E4%B8%AD%E5%BF%83%E5%8C%96/"/>
     <id>https://smallyu.net/2026/05/16/%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B9%B0%E7%9A%84%E5%8A%A0%E5%AF%86%E8%B4%A7%E5%B8%81%E4%B8%80%E5%AE%9A%E8%A6%81%E5%8E%BB%E4%B8%AD%E5%BF%83%E5%8C%96/</id>
@@ -676,9 +626,9 @@
     
     
     
-    <category term="编程语言" scheme="https://smallyu.net/tags/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80/"/>
-    
     <category term="Go" scheme="https://smallyu.net/tags/Go/"/>
+    
+    <category term="编程语言" scheme="https://smallyu.net/tags/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80/"/>
     
   </entry>
   
@@ -733,9 +683,9 @@ Web3 项目分析系列文章专用的 Paragraph 频道地址是：
     
     
     
-    <category term="AI" scheme="https://smallyu.net/tags/AI/"/>
-    
     <category term="项目分析" scheme="https://smallyu.net/tags/%E9%A1%B9%E7%9B%AE%E5%88%86%E6%9E%90/"/>
+    
+    <category term="AI" scheme="https://smallyu.net/tags/AI/"/>
     
   </entry>
   
