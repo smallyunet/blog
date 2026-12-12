@@ -250,69 +250,6 @@
   </entry>
   
   <entry>
-    <title>硬件钱包与资产安全</title>
-    <link href="https://smallyu.net/2026/01/25/%E7%A1%AC%E4%BB%B6%E9%92%B1%E5%8C%85%E4%B8%8E%E8%B5%84%E4%BA%A7%E5%AE%89%E5%85%A8/"/>
-    <id>https://smallyu.net/2026/01/25/%E7%A1%AC%E4%BB%B6%E9%92%B1%E5%8C%85%E4%B8%8E%E8%B5%84%E4%BA%A7%E5%AE%89%E5%85%A8/</id>
-    <published>2026-01-25T08:04:40.000Z</published>
-    <updated>2026-01-25T08:05:22.061Z</updated>
-    
-    <content type="html"><![CDATA[<p>加密货币的资金管理，从最安全到最不安全的方式排名是：</p><ol><li>家族信托</li><li>硬件钱包</li><li>MPC钱包</li><li>交易所托管</li><li>热钱包</li></ol><p>如果你不在乔布斯排行榜上，家族信托就跟你没关系。对于个人而言，硬件钱包是目前最安全的方案。</p><p>这里没有提多签钱包、助记词+Passphrase 之类的方案，因为那些方案在技术手段上复杂到你都用不明白，复杂的方案是无法长期留存的，反而会增加遗忘的风险，更不可靠。</p><p>那么有几个需要更正的对于硬件钱包的认识：</p><ol><li>硬件钱包是钥匙，不是保险柜</li><li>钱是存在助记词上，不是硬件钱包上</li><li>硬件钱包输错密码会直接清空数据</li><li>助记词不是打开保险柜的备用钥匙，助记词是保险柜本身</li></ol><p>而助记词安全也有几个有意思边界：</p><ol><li>你无法验证助记词是否已经泄露</li><li>如果你不把助记词拿出来，就无法验证助记词是否正确</li><li>你把助记词拿出来的行为本身，就增加了助记词暴露的风险</li></ol><p>所以去中心化资产在给你带来控制权的同时，也要求你自己承担资产安全的风险。</p>]]></content>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;加密货币的资金管理，从最安全到最不安全的方式排名是：&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;家族信托&lt;/li&gt;
-&lt;li&gt;硬件钱包&lt;/li&gt;
-&lt;li&gt;MPC钱包&lt;/li&gt;
-&lt;li&gt;交易所托管&lt;/li&gt;
-&lt;li&gt;热钱包&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;如果你不在乔布斯排行榜上，家族信托就跟你没</summary>
-        
-      
-    
-    
-    
-    
-    <category term="钱包" scheme="https://smallyu.net/tags/%E9%92%B1%E5%8C%85/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>预测市场比币圈更赌场</title>
-    <link href="https://smallyu.net/2026/01/15/%E9%A2%84%E6%B5%8B%E5%B8%82%E5%9C%BA%E6%AF%94%E5%B8%81%E5%9C%88%E6%9B%B4%E8%B5%8C%E5%9C%BA/"/>
-    <id>https://smallyu.net/2026/01/15/%E9%A2%84%E6%B5%8B%E5%B8%82%E5%9C%BA%E6%AF%94%E5%B8%81%E5%9C%88%E6%9B%B4%E8%B5%8C%E5%9C%BA/</id>
-    <published>2026-01-15T00:43:43.000Z</published>
-    <updated>2026-01-15T00:45:39.118Z</updated>
-    
-    <content type="html"><![CDATA[<ol><li>预测市场不存在长期主义</li><li>预测市场一定会有明确的结果</li><li>输的归零，风险不低于合约，高于现货，合约可以加仓，预测市场没商量</li><li>所以预测市场无法用于投资</li><li>预测市场的技术实现不是去中心化的，所以跟 web3 没关系，定位上类似于币安等 CEX</li><li>所以预测市场比土狗盘还残酷</li></ol>]]></content>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;ol&gt;
-&lt;li&gt;预测市场不存在长期主义&lt;/li&gt;
-&lt;li&gt;预测市场一定会有明确的结果&lt;/li&gt;
-&lt;li&gt;输的归零，风险不低于合约，高于现货，合约可以加仓，预测市场没商量&lt;/li&gt;
-&lt;li&gt;所以预测市场无法用于投资&lt;/li&gt;
-&lt;li&gt;预测市场的技术实现不是去中心化的，所以跟</summary>
-        
-      
-    
-    
-    
-    
-    <category term="预测市场" scheme="https://smallyu.net/tags/%E9%A2%84%E6%B5%8B%E5%B8%82%E5%9C%BA/"/>
-    
-  </entry>
-  
-  <entry>
     <title>为什么去中心化的跨链桥不可能实现</title>
     <link href="https://smallyu.net/2026/01/13/%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8E%BB%E4%B8%AD%E5%BF%83%E5%8C%96%E7%9A%84%E8%B7%A8%E9%93%BE%E6%A1%A5%E4%B8%8D%E5%8F%AF%E8%83%BD%E5%AE%9E%E7%8E%B0/"/>
     <id>https://smallyu.net/2026/01/13/%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8E%BB%E4%B8%AD%E5%BF%83%E5%8C%96%E7%9A%84%E8%B7%A8%E9%93%BE%E6%A1%A5%E4%B8%8D%E5%8F%AF%E8%83%BD%E5%AE%9E%E7%8E%B0/</id>
@@ -334,34 +271,6 @@
     
     
     <category term="跨链桥" scheme="https://smallyu.net/tags/%E8%B7%A8%E9%93%BE%E6%A1%A5/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>不要投资任何隐私币</title>
-    <link href="https://smallyu.net/2025/11/17/%E4%B8%8D%E8%A6%81%E6%8A%95%E8%B5%84%E4%BB%BB%E4%BD%95%E9%9A%90%E7%A7%81%E5%B8%81/"/>
-    <id>https://smallyu.net/2025/11/17/%E4%B8%8D%E8%A6%81%E6%8A%95%E8%B5%84%E4%BB%BB%E4%BD%95%E9%9A%90%E7%A7%81%E5%B8%81/</id>
-    <published>2025-11-17T14:36:29.000Z</published>
-    <updated>2025-11-17T14:37:26.258Z</updated>
-    
-    <content type="html"><![CDATA[<ol><li>除了试图犯罪以外，真正需要协议级隐私的场景很少</li><li>协议级隐私带来的是技术上的极度复杂、使用体验差</li><li>假如 ZEC 使用 100% 的 z 地址，CEX 首先会下架 ZEC</li><li>任何代币只要全过程匿名，将要面对的不只是CEX下架，还有各国政府的封禁</li><li>大型机构绝不会也不可以投资隐私币</li><li>隐私币绝不会成为国家储备</li><li>任何代币，只要警察对你进行物理监禁，技术型隐私就毫无意义</li><li>你需要生活在真实的世界中，而不是网络中</li></ol>]]></content>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;ol&gt;
-&lt;li&gt;除了试图犯罪以外，真正需要协议级隐私的场景很少&lt;/li&gt;
-&lt;li&gt;协议级隐私带来的是技术上的极度复杂、使用体验差&lt;/li&gt;
-&lt;li&gt;假如 ZEC 使用 100% 的 z 地址，CEX 首先会下架</summary>
-        
-      
-    
-    
-    
-    
-    <category term="投资" scheme="https://smallyu.net/tags/%E6%8A%95%E8%B5%84/"/>
     
   </entry>
   
