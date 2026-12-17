@@ -23,7 +23,7 @@ draft_date: 2021-11-20 22:51:01
 
 我在 GitBook 上绑定了自定义的域名。`smallyu.net` 这个域名托管在 Cloudflare 上，子域名 `gub.smallyu.net` 也是在 Cloudflare 上设置 DNS 记录。全世界都知道，Cloudflare 会提供免费的 CDN 服务，只要在 DNS 记录上打开 Proxy 的橙色按钮开关就可以了：
 
-<img src="1.png">
+<img src="1.png?v=5e452989">
 
 当时在解析到 GitBook 的时候，开关是打开的。之后没几天，正好遇到了 GitBook 改版大升级，写作界面完全改变了。改版后一两天，我想要更新一些页面的内容，发现改版后的 GitBook 操作流程反直觉、bug 满天飞，每次修改都相当于 Git
 的 Pull Request，而且每次点编辑按钮，都会新增一个 Pull Request 的条目。当同时存在多个 Pull Request 记录时，页面状态会完全不可控，这个是 1、那个是 2、另一个是 3，还不能增量合并，因为你无法区分两个 PR 之间，一些内容是没修改过还是被删除了。重点在于，PR 没有删除选项，稍微有点强迫症都受不了。网速不好的时候，多刷新两下编辑页面，草稿箱就会多出好几个 PR 的条目，还不知道哪个是刚刚修改的。包括一些其他使用体验上的小问题，当时我还吐槽说：
@@ -49,15 +49,15 @@ gub.smallyu.net.	300	IN	A	172.67.146.253
 
 Cloudflare 有一个 Caching 的配置，也提供了 Purge 的能力：
 
-<img src="2.png">
+<img src="2.png?v=480c6e94">
 
 在点过很多次 Purge Everything 的按钮后，CDN 内容仍然没有刷新，即使打开其他人都说有效的开发者模式，也是徒劳：
 
-<img src="3.png">
+<img src="3.png?v=c3335fad">
 
 包括自定义页面规则，不走任何缓存，也无济于事：
 
-<img src="4.png">
+<img src="4.png?v=c0e294ac">
 
 甚至为了让内容更新生效，我在 GitBook 上删除了原有的 Workspace，还注销了账号。仍然没有用。
 
@@ -76,11 +76,11 @@ Cloudflare 有一些 partners，这些 partners 有着控制 Cloudflare DNS 的�
 
 我发邮件给 GitBook Support：
 
-<img src="11.png">
+<img src="11.png?v=9475c5f8">
 
 没想到 GitBook Supoort 一天之内就回复并解决了问题：
 
-<img src="12.png">
+<img src="12.png?v=b91dcb3c">
 
 经过测试，现在一些正常，确实是那样的原因。
 
